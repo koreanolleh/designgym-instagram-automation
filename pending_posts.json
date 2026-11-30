@@ -1,43 +1,7 @@
 {
-  "week_of": "2026-11-23",
-  "plan_idx": 0,
+  "week_of": "2026-11-30",
+  "plan_idx": 1,
   "history": [
-    {
-      "week_of": "2026-10-05",
-      "days": [
-        {
-          "product": "kettlebell_grey",
-          "setup": "set_rug_evening_lamp",
-          "angles": [
-            "ang_topdown_feet",
-            "ang_three_quarter",
-            "ang_through_frame"
-          ],
-          "props": "props_tumbler_cap",
-          "shadow": "shadow_blinds"
-        },
-        {
-          "product": "mat_active_steps",
-          "setup": "set_oak_linen",
-          "angles": [
-            "ang_three_quarter",
-            "ang_near_edge"
-          ],
-          "props": "props_water_towel",
-          "shadow": "shadow_mullion"
-        },
-        {
-          "product": "band",
-          "setup": "set_hallway_doorlight",
-          "angles": [
-            "ang_low_floor",
-            "ang_topdown_feet"
-          ],
-          "props": "props_mug_book",
-          "shadow": "shadow_railing"
-        }
-      ]
-    },
     {
       "week_of": "2026-10-12",
       "days": [
@@ -293,70 +257,116 @@
           "shadow": "shadow_frame"
         }
       ]
+    },
+    {
+      "week_of": "2026-11-30",
+      "days": [
+        {
+          "product": "mat_before_sunrise",
+          "setup": "set_studio_north",
+          "angles": [
+            "ang_low_floor",
+            "ang_three_quarter",
+            "ang_near_edge"
+          ],
+          "props": "props_stone_tray",
+          "shadow": "shadow_monstera"
+        },
+        {
+          "product": "band",
+          "setup": "set_marble_cool",
+          "angles": [
+            "ang_three_quarter",
+            "ang_through_frame"
+          ],
+          "props": "props_water_towel",
+          "shadow": "shadow_curtain"
+        },
+        {
+          "product": "kettlebell_mint",
+          "setup": "set_travertine_arch",
+          "angles": [
+            "ang_in_hand",
+            "ang_shadow_edge",
+            "ang_close_low"
+          ],
+          "props": "props_tumbler_cap",
+          "shadow": "shadow_blinds"
+        }
+      ]
     }
   ],
   "posts": {
     "Tuesday": {
-      "date": "2026-11-24",
-      "product": "요가매트 Active steps",
-      "hook": "콘크리트 로프트 — 검정 스틸창, 높은 천장 / 무광 세라믹 화병 + 마른 가지 / 난간 세로줄 / 로우앵글 - 바닥에 폰을 붙이고",
+      "date": "2026-12-01",
+      "product": "요가매트 Before sunrise",
+      "hook": "작업실 — 북향 큰 창, 고른 빛 / 돌 트레이 + 양초 / 몬스테라 잎 / 로우앵글 - 바닥에 폰을 붙이고, 허리 높이 사선 - 방이 함께 보이게, 가까이서 가장자리와 두께가 보이게",
       "images": [
         {
-          "path": "images/2026-11-23/tue_1_mat_active_steps.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/4a0738b6-f54b-45a6-ad96-e338cd531b0b.jpg"
+          "path": "images/2026-11-30/tue_1_mat_before_sunrise.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/b9f7943e-a1ab-4dd8-9499-c1aede3055d3.jpg"
+        },
+        {
+          "path": "images/2026-11-30/tue_2_mat_before_sunrise.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/03395463-ec2e-4c91-9e1f-927e89ec439d.jpg"
+        },
+        {
+          "path": "images/2026-11-30/tue_3_mat_before_sunrise.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/f58700ec-4136-4c8a-a6c7-12eaed9256f7.jpg"
         }
       ],
-      "caption": "두께는 8mm입니다.\n무릎 대는 동작이 많아서 좀 두껍게 만들었어요.\n\n층간소음 걱정없고, 무릎을 지켜주는 두께 8mm",
-      "hashtags": "#디자인짐 #요가매트 #홈트 #홈요가 #공간의취향",
-      "tiktok_title": "움직임에도 취향이 있으니까 #디자인짐 #요가매트 #홈트\n\n---",
-      "posted": true,
-      "ig_posted": true,
-      "tiktok_posted": true,
-      "posted_on": "2026-11-24"
+      "caption": "운동이 끝나도 접지 않습니다.\n\n그대로 두어도 어색하지 않으니까.\n치울 이유가 없으면 다시 서게 됩니다.",
+      "hashtags": "#디자인짐 #요가매트 #홈트인테리어 #거실인테리어 #홈요가",
+      "tiktok_title": "치워야 할 이유가 없어서 #디자인짐 #요가매트 #홈트인테리어\n\n---",
+      "posted": false,
+      "ig_posted": null,
+      "tiktok_posted": null
     },
     "Thursday": {
-      "date": "2026-11-26",
-      "product": "소프트 실리콘 모던 덤벨 1kg (아이보리)",
-      "hook": "유리 선룸 — 격자 창, 역광 / 원목 스툴 위 접은 리넨 / 창틀 격자 / 바닥 가까이 낮게 - 제품이 화면을 가로지르게, 허리 높이 사선 - 방이 함께 보이게",
+      "date": "2026-12-03",
+      "product": "힙업밴드 (3개입)",
+      "hook": "대리석 파우더룸 — 차가운 아침 빛 / 물병 + 개어둔 수건 / 커튼 주름 / 허리 높이 사선 - 방이 함께 보이게, 문틀 너머 - 옆방에서 흘깃",
       "images": [
         {
-          "path": "images/2026-11-23/thu_1_dumbbell_ivory.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/6286bc61-f351-41c3-a7ae-491c41226835.jpg"
+          "path": "images/2026-11-30/thu_1_band.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/49442cd9-f7f5-4fbe-b3f2-5b80b2aaebbb.jpg"
         },
         {
-          "path": "images/2026-11-23/thu_2_dumbbell_ivory.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/47930437-6efe-42a0-aa4e-e4ec819d83f9.jpg"
+          "path": "images/2026-11-30/thu_2_band.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/2c2ac1a8-c288-4945-97be-c72f57d89115.jpg"
         }
       ],
-      "caption": "1kg 짜리 2개가 1세트예요!\n매일 들 수 있는 무게로 정했어요.\n\n무거운 건 큰맘 먹어야 꺼내게 되는데, 이건 그냥 들게 됩니다.",
-      "hashtags": "#디자인짐 #덤벨 #모던덤벨 #인테리어운동기구 #홈트",
-      "tiktok_title": "선반 위에 두는 운동기구 #디자인짐 #덤벨 #모던덤벨\n\n---",
-      "posted": true,
-      "ig_posted": true,
-      "tiktok_posted": true,
-      "posted_on": "2026-11-26"
+      "caption": "라텍스 아니고 직물이라 맨살에 바로 걸쳐도 안 집혀요.\n힘줘도 말려 올라가지 않게 짰습니다.",
+      "hashtags": "#디자인짐 #힙업밴드 #천밴드 #운동밴드 #하체운동",
+      "tiktok_title": "맨살에 닿아도 괜찮은 #디자인짐 #힙업밴드 #천밴드\n\n---",
+      "posted": false,
+      "ig_posted": null,
+      "tiktok_posted": null
     },
     "Sunday": {
-      "date": "2026-11-29",
-      "product": "요가매트 Warm sunlight",
-      "hook": "일본식 미니멀 — 라이스페이퍼 스크린, 낮은 빛 / 황동 그릇 + 리넨 천 / 문틀 빛 쐐기 / 허리 높이 사선 - 방이 함께 보이게, 가까이서 가장자리와 두께가 보이게",
+      "date": "2026-12-06",
+      "product": "문 케틀벨 4.5kg (라이트민트)",
+      "hook": "트래버틴 바닥 + 아치 벽, 한낮 / 텀블러 + 개어둔 캡 / 블라인드 가로줄 / 손으로 윗부분을 쥐고 들어올리듯, 그림자 경계가 제품을 가로지르게, 바닥 가까이 낮게 - 제품이 화면을 가로지르게",
       "images": [
         {
-          "path": "images/2026-11-23/sun_2_mat_warm_sunlight.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/d7d4780b-b830-43a0-a532-ac633a7383ae.jpg"
+          "path": "images/2026-11-30/sun_1_kettlebell_mint.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/6bc2c669-7799-4270-89a0-4d514e4e4863.jpg"
         },
         {
-          "path": "images/2026-11-23/sun_3_mat_warm_sunlight.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/5dd767a7-dca9-449f-8da9-e861406be261.jpg"
+          "path": "images/2026-11-30/sun_2_kettlebell_mint.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/3d557f2f-3d6a-47fc-9e18-ee9694e12857.jpg"
+        },
+        {
+          "path": "images/2026-11-30/sun_3_kettlebell_mint.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/74c6657a-6159-4ecb-9a75-510b2587353b.jpg"
         }
       ],
-      "caption": "그냥 펼쳐두고 쓸 수 있게 만들었어요.\n이제 치우지말고, 펼쳐두세요.\n\n내 공간에 어울리는 나만의 홈트레이닝\n디자인짐.",
-      "hashtags": "#디자인짐 #요가매트 #디자인소품 #인테리어소품 #홈요가",
-      "tiktok_title": "매일 밟고 지나갈 그림 #디자인짐 #요가매트 #디자인소품\n\n---",
-      "posted": true,
-      "ig_posted": true,
-      "tiktok_posted": true,
-      "posted_on": "2026-11-29"
+      "caption": "딱딱한 덤벨이나 케틀벨은 내려놓을 때마다 소리가 남습니다.\n\n아파트에서는 그게 가장 신경 쓰이는 일.\n\n더 조용하고, 더 예쁘게 운동할 수 있게,\n디자인짐 문케틀벨.",
+      "hashtags": "#디자인짐 #케틀벨 #문케틀벨 #층간소음 #아파트홈트",
+      "tiktok_title": "내려놓아도 조용한 무게 #디자인짐 #케틀벨 #문케틀벨\n\n---",
+      "posted": false,
+      "ig_posted": null,
+      "tiktok_posted": null
     }
   }
 }
