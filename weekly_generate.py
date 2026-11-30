@@ -71,14 +71,10 @@ def build_snap_prompt(lib, product_key, setup_key, angle_key, props_key=None, sh
     # 예전엔 element 가 있으면 매트만 스펙을 붙여서, 밴드·케틀벨이 참조만 보고 모양을 지어냈다
     # (목요일 케틀벨이 바닥 평평한 초승달이 아니라 그냥 링으로 나와 반려).
     if p.get("element"):
-        # 2026-11-30: 여기서 '마크까지 정확히 재현하라'고 시키고, 아래 제품 규칙에서는
-        # '마크를 그리지 마라'고 해서 서로 부딪쳤다. 모델은 앞쪽을 택해 글자를 그렸고
-        # 매번 좌우가 뒤집혔다. 참조는 형태·색·무늬까지만 쓰고, 마크는 명시적으로 제외한다.
         parts += [f"THE PRODUCT IS <<<{p['element']}>>> - reproduce this exact registered product: its shape, "
-                  "proportions, printed artwork, colours and thickness must match the reference product "
-                  "photograph precisely. Do not invent a different form, a different print or a different "
-                  "colourway. ONE EXCEPTION to copying the reference: any printed, moulded or engraved mark "
-                  "or lettering it shows must NOT be drawn - leave that area as plain product surface."]
+                  "proportions, printed artwork, colours, thickness and its real printed or moulded mark must "
+                  "match the reference product photograph precisely. Do not invent a different form, a "
+                  "different print or a different colourway."]
     if p["kind"] == "mat":
         parts += ["THE MAT: " + sh["mat_body"],
                   sh["mat_artwork_guard"],
