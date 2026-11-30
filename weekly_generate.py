@@ -158,7 +158,11 @@ def pool_key_for(lib, product_key):
 
 HISTORY_WEEKS = 8          # 최근 몇 주치 조합을 기억해 되풀이를 피할지
 SETUP_COOLDOWN_WEEKS = 2   # 같은 방은 이 기간 안에 다시 쓰지 않는다 (방 10개 / 주 3일)
-PROP_COOLDOWN_WEEKS = 1    # 소품·그림자는 가짓수가 적어 한 주만 피한다 — 대신 매주 반드시 바뀐다
+# 2026-11-30 "맨날 소품이 어떻게 똑같냐" — 소품이 8종뿐이라 주 3장씩 쓰면 3주면 한 바퀴였다.
+# 실측: props_water_towel 이 10/12·10/26·11/16·11/30, props_tumbler_cap 도 같은 주에 재등장.
+# 소품을 20종으로 늘리고 회피 기간을 3주(=9장)로 넓힌다. 그림자는 6종뿐이라 따로 둔다.
+PROP_COOLDOWN_WEEKS = 3
+SHADOW_COOLDOWN_WEEKS = 1
 
 
 def recent_combos(existing):
@@ -175,9 +179,10 @@ def recent_combos(existing):
             anglesets.add(frozenset(day.get("angles") or []))
     recent = [day for wk in hist[-SETUP_COOLDOWN_WEEKS:] for day in wk.get("days", [])]
     near = [day for wk in hist[-PROP_COOLDOWN_WEEKS:] for day in wk.get("days", [])]
+    near_sh = [day for wk in hist[-SHADOW_COOLDOWN_WEEKS:] for day in wk.get("days", [])]
     hot_setups = {day.get("setup") for day in recent}
     hot_props = {day.get("props") for day in near if day.get("props")}
-    hot_shadows = {day.get("shadow") for day in near if day.get("shadow")}
+    hot_shadows = {day.get("shadow") for day in near_sh if day.get("shadow")}
     return pairs, anglesets, hot_setups, hot_props, hot_shadows
 
 
@@ -230,7 +235,9 @@ def pick_setup_and_angles(lib, product_key, day_idx, n, week_no,
     chosen = chosen or [angles[(week_no + day_idx + k) % len(angles)] for k in range(n)]
 
     def pick(pool, hot, salt):
-        keys = list(pool)
+        # 밑줄 키는 보관용이다 — 방과 같은 규칙으로 배분에서 뺀다. 이게 없으면
+        # 폐기한 소품·그림자(_removed_shadow_monstera 등)가 그대로 다시 걸린다.
+        keys = [k for k in pool if not k.startswith("_")]
         for bump in range(len(keys)):
             cand = keys[(week_no * 2 + cycle + day_idx * salt + bump) % len(keys)]
             if cand not in (hot or ()):

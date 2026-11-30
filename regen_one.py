@@ -76,7 +76,10 @@ def main():
     saved = {d["day"]: d for d in plan.get("day_plan", [])} if plan.get("day_plan") else {}
     rec = saved.get(day, {})
     setup = os.environ.get("SETUP") or rec.get("setup")
-    props, shadow = rec.get("props"), rec.get("shadow")
+    # 2026-11-30 "맨날 소품이 어떻게 똑같냐" — 반려 사유가 방이 아니라 소품일 때가 있다.
+    # 그때 소품만 갈아끼울 수 있어야 한다. 비우면 종전처럼 그 날 쓰던 것을 그대로 쓴다.
+    props = os.environ.get("PROPS") or rec.get("props")
+    shadow = os.environ.get("SHADOW") or rec.get("shadow")
     if not setup:
         # day_plan 이 없던 주차 — 훅 문구 앞머리가 방 이름이다.
         head = post.get("hook", "").split(" / ")[0].strip()

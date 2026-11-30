@@ -21,6 +21,14 @@ on:
         description: '방도 바꿀 때만 setups 키. 비우면 그 날 쓰던 방 그대로'
         required: false
         default: ''
+      props:
+        description: '소품만 바꿀 때 prop_sets 키. 비우면 그 날 쓰던 소품 그대로'
+        required: false
+        default: ''
+      shadow:
+        description: '그림자만 바꿀 때 shadow_motifs 키. 비우면 그대로'
+        required: false
+        default: ''
       pose_ref:
         description: '자세 참조 사진 경로 (예: brand/pose_ref/band_two_hands.jpg). 비우면 안 씀'
         required: false
@@ -57,6 +65,8 @@ jobs:
           SLOT: ${{ github.event.inputs.slot }}
           ANGLE: ${{ github.event.inputs.angle }}
           SETUP: ${{ github.event.inputs.setup }}
+          PROPS: ${{ github.event.inputs.props }}
+          SHADOW: ${{ github.event.inputs.shadow }}
           POSE_REF: ${{ github.event.inputs.pose_ref }}
           DRY: ${{ github.event.inputs.dry }}
         run: python3 regen_one.py
