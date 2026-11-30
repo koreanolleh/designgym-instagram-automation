@@ -100,7 +100,9 @@ def main():
                 if not isinstance(pool, list):
                     continue
                 for item in pool:
-                    if norm(item["t"]) == norm(b):
+                    # t 가 없는 항목도 있다(2026-11-30: 손으로 넣은 문구에 빼먹었다).
+                    # 여기서 터지면 다음 단계인 주간 생성까지 멈춰 그 주 초안이 안 나온다.
+                    if norm(item.get("t")) == norm(b):
                         item["t"] = a
                         item["by"] = "ceo"
                         item["learned_at"] = ev.get("date", "")[:10]

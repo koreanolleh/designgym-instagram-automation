@@ -242,6 +242,20 @@ def pick_setup_and_angles(lib, product_key, day_idx, n, week_no,
     return setup, chosen, props, shadow
 
 
+def item_title(c):
+    """풀 항목의 틱톡 제목. t 가 없으면 본문 첫 줄로 대신한다.
+
+    2026-11-30: 사장님이 구술한 문구 3건을 내가 풀에 넣을 때 t·h 를 빼먹었고,
+    그 항목이 뽑히면 KeyError 로 **주간 생성 전체가 터지는** 상태였다(실제로
+    learn_captions 단계에서 먼저 터져 그 주 초안이 안 나왔다). 키 하나 빠진 걸로
+    한 주가 날아가지 않게, 없으면 본문에서 만들어 쓴다 — 멈추는 것보다 낫다.
+    """
+    t = (c.get("t") or "").strip()
+    if t:
+        return t
+    return ((c.get("c") or "").strip().split("\n")[0] or "디자인짐")[:40]
+
+
 def caption_for(lib, product_key, seen, is_closer, week_no=0, angle_keys=None, used=None):
     """seen: 이번 주에 그 제품군을 몇 번째로 쓰는지(0부터). week_no: ISO 주차.
     angle_keys: 그날 찍은 앵글들. used: 이번 주에 이미 쓴 문구 제목들(집합).
@@ -277,15 +291,15 @@ def caption_for(lib, product_key, seen, is_closer, week_no=0, angle_keys=None, u
     cycle = week_no // max(1, len(lib.get("week_plans") or [1]))
     start = (week_no + cycle * 3 + seen) % len(fits)
     order = fits[start:] + fits[:start]
-    c = next((x for x in order if x["t"] not in used), order[0])
-    used.add(c["t"])
+    c = next((x for x in order if item_title(c=x) not in used), order[0])
+    used.add(item_title(c=c))
 
     # 브랜드 서명은 한 주를 닫는 날에만, 본문이 이미 브랜드로 끝나지 않을 때만 붙인다.
     body = c["c"]
     if is_closer and "디자인짐" not in body:
         body += lib["brand_tail"]
-    title = c["t"]
-    tags = c["h"]
+    title = item_title(c=c)
+    tags = c.get("h") or lib.get("default_hashtags", "#디자인짐 #홈트")
     tt = f"{title} {' '.join(tags.split()[:3])}"
     return body, tags, tt[:90]
 
