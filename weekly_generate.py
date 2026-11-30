@@ -205,7 +205,10 @@ def pick_setup_and_angles(lib, product_key, day_idx, n, week_no,
     # 'ang_stretch_in_hand'(밴드를 손에 걸어 늘리는 컷)처럼 한 제품에만 말이 되는 구도를
     # 케틀벨·덤벨 날에 끌어다 쓰지 않기 위해서다(2026-11-02).
     tags = {kind, lib["products"][product_key]["kind"]}
-    angles = [a for a, v in lib["angles"].items() if tags & set(v["kinds"])]
+    # avoid_products: 그 제품에만 말이 안 되는 구도를 뺀다. 2026-11-30에 '제품이 바닥에 누워
+    # 화면을 가로지른다'는 앵글이 케틀벨을 도넛처럼 눕혔다 — 평평한 밑면으로 서야 하는 제품이다.
+    angles = [a for a, v in lib["angles"].items()
+              if tags & set(v["kinds"]) and product_key not in (v.get("avoid_products") or ())]
     cycle = week_no // max(1, len(lib.get("week_plans") or [1]))
 
     def rotate(bump):
