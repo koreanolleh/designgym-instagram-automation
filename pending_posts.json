@@ -1,43 +1,7 @@
 {
-  "week_of": "2026-11-30",
-  "plan_idx": 1,
+  "week_of": "2026-12-07",
+  "plan_idx": 2,
   "history": [
-    {
-      "week_of": "2026-10-12",
-      "days": [
-        {
-          "product": "kettlebell_grey",
-          "setup": "set_concrete_loft",
-          "angles": [
-            "ang_through_frame",
-            "ang_close_object"
-          ],
-          "props": "props_linen_stool",
-          "shadow": "shadow_railing"
-        },
-        {
-          "product": "mat_active_steps",
-          "setup": "set_sunroom_glass",
-          "angles": [
-            "ang_near_edge",
-            "ang_through_frame"
-          ],
-          "props": "props_water_towel",
-          "shadow": "shadow_blinds"
-        },
-        {
-          "product": "band",
-          "setup": "set_japanese_wood",
-          "angles": [
-            "ang_close_object",
-            "ang_in_hand",
-            "ang_shadow_edge"
-          ],
-          "props": "props_tumbler_cap",
-          "shadow": "shadow_none"
-        }
-      ]
-    },
     {
       "week_of": "2026-10-19",
       "days": [
@@ -294,74 +258,116 @@
           "shadow": "shadow_blinds"
         }
       ]
+    },
+    {
+      "week_of": "2026-12-07",
+      "days": [
+        {
+          "product": "kettlebell_grey",
+          "setup": "set_deep_green",
+          "angles": [
+            "ang_close_object",
+            "ang_in_hand",
+            "ang_low_floor"
+          ],
+          "props": "props_round_speaker",
+          "shadow": "shadow_railing"
+        },
+        {
+          "product": "mat_active_steps",
+          "setup": "set_gallery_white",
+          "angles": [
+            "ang_three_quarter",
+            "ang_near_edge"
+          ],
+          "props": "props_rattan_basket",
+          "shadow": "shadow_frame"
+        },
+        {
+          "product": "band",
+          "setup": "set_hotel_linen",
+          "angles": [
+            "ang_stretch_in_hand",
+            "ang_close_low",
+            "ang_low_floor"
+          ],
+          "props": "props_wool_cushion",
+          "shadow": "shadow_mullion"
+        }
+      ]
     }
   ],
   "posts": {
     "Tuesday": {
-      "date": "2026-12-01",
-      "product": "요가매트 Before sunrise",
-      "hook": "작업실 — 북향 큰 창, 고른 빛 / 돌 트레이 + 양초 / 몬스테라 잎 / 로우앵글 - 바닥에 폰을 붙이고, 허리 높이 사선 - 방이 함께 보이게, 가까이서 가장자리와 두께가 보이게",
+      "date": "2026-12-08",
+      "product": "문 케틀벨 4.5kg (라이트그레이)",
+      "hook": "짙은 녹색 벽 + 다크 월넛, 늦은 오후 / 작은 원형 패브릭 스피커 / 난간 세로줄 / 가까이 - 제품이 화면 절반, 손으로 윗부분을 쥐고 들어올리듯, 로우앵글 - 바닥에 폰을 붙이고",
       "images": [
         {
-          "path": "images/2026-11-30/tue_2_mat_before_sunrise.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/03395463-ec2e-4c91-9e1f-927e89ec439d.jpg"
+          "path": "images/2026-12-07/tue_1_kettlebell_grey.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/6c1184b2-c0b6-4355-8aaf-fcd00301631b.jpg"
         },
         {
-          "path": "images/2026-11-30/tue_3_mat_before_sunrise.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/f58700ec-4136-4c8a-a6c7-12eaed9256f7.jpg"
+          "path": "images/2026-12-07/tue_2_kettlebell_grey.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/18839a1e-c7b0-42fa-9d9a-8f6d133ca311.jpg"
+        },
+        {
+          "path": "images/2026-12-07/tue_3_kettlebell_grey.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/ea18111a-daff-4849-b494-1492a81ff419.jpg"
         }
       ],
-      "caption": "운동이 끝나도 치우지않아도 돼요.\n펼쳐놔도 깔끔해보이거든요.\n\n펼쳐두는 요가매트, 디자인짐",
-      "hashtags": "#디자인짐 #요가매트 #홈트인테리어 #거실인테리어 #홈요가",
-      "tiktok_title": "치워야 할 이유가 없어서 #디자인짐 #요가매트 #홈트인테리어\n\n---",
-      "posted": true,
-      "ig_posted": true,
-      "tiktok_posted": true,
-      "posted_on": "2026-12-01"
+      "caption": "4.5kg 문 케틀벨\n\n공간에 어울리는 디자인과 무게,\n내 공간에 운동이 깃들다, 디자인짐",
+      "hashtags": "#디자인짐 #케틀벨 #문케틀벨 #홈트 #케틀벨운동",
+      "tiktok_title": "매일 들 수 있는 무게 케틀벨 #디자인짐 #케틀벨 #문케틀벨\n\n---",
+      "posted": false,
+      "ig_posted": null,
+      "tiktok_posted": null
     },
     "Thursday": {
-      "date": "2026-12-03",
-      "product": "힙업밴드 (3개입)",
-      "hook": "대리석 파우더룸 — 차가운 아침 빛 / 물병 + 개어둔 수건 / 커튼 주름 / 허리 높이 사선 - 방이 함께 보이게, 가까이 - 제품이 화면 절반",
+      "date": "2026-12-10",
+      "product": "요가매트 Active steps",
+      "hook": "갤러리 화이트큐브 — 천창 빛 / 라탄 바구니에 갠 수건 / 문틀 빛 쐐기 / 허리 높이 사선 - 방이 함께 보이게, 가까이서 가장자리와 두께가 보이게",
       "images": [
         {
-          "path": "images/2026-11-30/thu_1_band.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/b40e8573-4527-49e9-acb9-447992138991.jpg"
+          "path": "images/2026-12-07/thu_1_mat_active_steps.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/f8afddb9-8be5-4b0a-aeae-d64679c44bec.jpg"
         },
         {
-          "path": "images/2026-11-30/thu_2_band.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/82e95a97-150d-4cf0-8269-d5c0303ca337.jpg"
+          "path": "images/2026-12-07/thu_2_mat_active_steps.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/3cde81d2-3698-4d6e-90ae-ad4b3d682899.jpg"
         }
       ],
-      "caption": "3개가 1세트예요.\n강도가 다 달라서 내 컨디션과 근력에 맞게 운동할 수 있어요.\n\n안쪽은 실리콘 처리가 되어 있어서\n운동 시 말려올라가지 않아요.",
-      "hashtags": "#디자인짐 #힙업밴드 #천밴드 #운동밴드 #하체운동",
-      "tiktok_title": "맨살에 닿아도 괜찮은 #디자인짐 #힙업밴드 #천밴드\n\n---",
-      "posted": true,
-      "ig_posted": true,
-      "tiktok_posted": true,
-      "posted_on": "2026-12-04"
+      "caption": "팔 벌려도 손이 매트 안에 들어오는 폭 61cm!\n좁은 방에도 들어가게 맞췄어요.",
+      "hashtags": "#디자인짐 #요가매트 #자취방 #원룸인테리어 #홈트",
+      "tiktok_title": "61cm의 여유 #디자인짐 #요가매트 #자취방\n\n---",
+      "posted": false,
+      "ig_posted": null,
+      "tiktok_posted": null
     },
     "Sunday": {
-      "date": "2026-12-06",
-      "product": "문 케틀벨 4.5kg (라이트민트)",
-      "hook": "트래버틴 바닥 + 아치 벽, 한낮 / 텀블러 + 개어둔 캡 / 블라인드 가로줄 / 허리 높이 사선 - 방이 함께 보이게, 가까이 - 제품이 화면 절반, 바닥 가까이 낮게 - 제품이 화면을 가로지르게",
+      "date": "2026-12-13",
+      "product": "힙업밴드 (3개입)",
+      "hook": "호텔 스위트 — 리넨과 우드, 늦은 오후 / 바닥에 둔 울 쿠션 / 창틀 격자 / 양손으로 팽팽하게 당기며 - 상세페이지 자세, 바닥 가까이 낮게 - 제품이 화면을 가로지르게, 로우앵글 - 바닥에 폰을 붙이고",
       "images": [
         {
-          "path": "images/2026-11-30/sun_2_kettlebell_mint.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/9acfce48-13c0-4bea-a35a-d6c4dc274f11.jpg"
+          "path": "images/2026-12-07/sun_1_band.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/c5c941dc-9ef7-4761-9fae-b3bc9e6565c4.jpg"
         },
         {
-          "path": "images/2026-11-30/sun_3_kettlebell_mint.jpg",
-          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/35899580-74f7-464f-89f8-9ecd4a143cd1.jpg"
+          "path": "images/2026-12-07/sun_2_band.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/0518667b-cffe-4379-8d1d-6f0072999982.jpg"
+        },
+        {
+          "path": "images/2026-12-07/sun_3_band.jpg",
+          "image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EsdfRF7kvmllizYFlucaSxrIC0/8f3a9f0a-2ec0-4890-af9a-5e999969abb2.jpg"
         }
       ],
-      "caption": "보름달을 형상화한 문 케틀벨.\n\n어디에서나 운동할 수 있도록\n최대한 예쁘게 만들었어요.\n\n내 공간에 어울리는 나만의 홈트레이닝\n디자인짐.",
-      "hashtags": "#디자인짐 #케틀벨 #문케틀벨 #층간소음 #아파트홈트",
-      "tiktok_title": "내려놓아도 조용한 무게 #디자인짐 #케틀벨 #문케틀벨\n\n---",
-      "posted": true,
-      "ig_posted": true,
-      "tiktok_posted": true,
-      "posted_on": "2026-12-06"
+      "caption": "아무대나 툭 던져놔도\n어울리는 힙업밴드.\n\n보이면 한 세트 더 하게 되고,\n보여도 지저분하지 않으니까.\n\n내 공간에 어울리는 나만의 홈트레이닝\n디자인짐.",
+      "hashtags": "#디자인짐 #힙업밴드 #홈트 #운동루틴 #리빙스타그램",
+      "tiktok_title": "굴러다녀도 괜찮은 것들 #디자인짐 #힙업밴드 #홈트\n\n---",
+      "posted": false,
+      "ig_posted": null,
+      "tiktok_posted": null
     }
   }
 }
