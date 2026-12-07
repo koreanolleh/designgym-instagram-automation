@@ -477,12 +477,8 @@
       "kinds": [
         "object"
       ],
-      "prompt": "Camera: a young Korean woman has just picked the product UP and holds it in front of her. If the product comes as a pair she holds ONLY ONE - the other stays on the floor or out of frame. She holds it the way the brand's own photographs show: the hand closed around the MIDDLE of the body, fingers curled right around it and the thumb wrapped to meet them, the ends protruding past the fist on both sides. NEVER gripped by one end, NEVER pinched between fingertips, NEVER balanced on the fingers. Only her hand and forearm are visible - slim fingers, neat short unpainted nails, clearly a woman's hand - no face, no body, no second person. IF THE PRODUCT IS THE RING-SHAPED MOON KETTLEBELL: she grips the THICK OUTER RIM from the side, palm and fingers wrapped around the outside of the body the way you would carry a heavy pan by its rim, the kettlebell hanging down beside her thigh with her arm relaxed and straight. NEVER with fingers poked through the centre hole, NEVER held flat like a plate or a discus, NEVER raised up in front of her face.",
-      "avoid_products": [
-        "kettlebell_grey",
-        "kettlebell_mint"
-      ],
-      "_note": "2026-12-07: 링형 케틀벨은 '손에 든' 구도에서 번번이 구멍에 손가락을 끼워 접시처럼 든다(11/30 민트, 12/07 그레이). 프롬프트 보강 2회 실패 — 제품에서 제외한다. 덤벨은 이 구도가 잘 나오므로 그대로 쓴다."
+      "prompt": "Camera: a young Korean woman has just picked the product UP and holds it in front of her. If the product comes as a pair she holds ONLY ONE - the other stays on the floor or out of frame. She holds it the way the brand's own photographs show: the hand closed around the MIDDLE of the body, fingers curled right around it and the thumb wrapped to meet them, the ends protruding past the fist on both sides. NEVER gripped by one end, NEVER pinched between fingertips, NEVER balanced on the fingers. Only her hand and forearm are visible - slim fingers, neat short unpainted nails, clearly a woman's hand - no face, no body, no second person. IF THE PRODUCT IS THE RING-SHAPED MOON KETTLEBELL: the large hole IS the handle - she puts her hand THROUGH the hole and grips the inner edge, which is how this product is actually used. BUT THE BODY KEEPS ITS REAL SHAPE even while held: the hole stays OFF-CENTRE, pushed up and to one side so the mass below reads as a thick CRESCENT, and the bottom edge stays CUT FLAT in a clean straight line. It must never become a symmetrical doughnut with the hole in the middle, and the underside must never round out.",
+      "_note": "2026-12-07: 11/30 에 '바깥 테를 쥐어라'로 바꿨던 것은 오판이었다 — 구멍이 곧 손잡이이고 사장님도 '이건 괜찮은데?' 라고 하셨다. 반려 사유는 파지법이 아니라 형태였다(구멍이 한가운데, 밑면이 둥긂). 손에 들려 있어도 초승달+평평한 밑면을 유지하도록 못박았다."
     },
     "ang_shadow_edge": {
       "hook": "그림자 경계가 제품을 가로지르게",
