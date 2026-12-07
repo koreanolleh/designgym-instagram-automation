@@ -477,7 +477,12 @@
       "kinds": [
         "object"
       ],
-      "prompt": "Camera: a young Korean woman has just picked the product UP and holds it in front of her. If the product comes as a pair she holds ONLY ONE - the other stays on the floor or out of frame. She holds it the way the brand's own photographs show: the hand closed around the MIDDLE of the body, fingers curled right around it and the thumb wrapped to meet them, the ends protruding past the fist on both sides. NEVER gripped by one end, NEVER pinched between fingertips, NEVER balanced on the fingers. Only her hand and forearm are visible - slim fingers, neat short unpainted nails, clearly a woman's hand - no face, no body, no second person. IF THE PRODUCT IS THE RING-SHAPED MOON KETTLEBELL: she grips the THICK OUTER RIM from the side, palm and fingers wrapped around the outside of the body the way you would carry a heavy pan by its rim, the kettlebell hanging down beside her thigh with her arm relaxed and straight. NEVER with fingers poked through the centre hole, NEVER held flat like a plate or a discus, NEVER raised up in front of her face."
+      "prompt": "Camera: a young Korean woman has just picked the product UP and holds it in front of her. If the product comes as a pair she holds ONLY ONE - the other stays on the floor or out of frame. She holds it the way the brand's own photographs show: the hand closed around the MIDDLE of the body, fingers curled right around it and the thumb wrapped to meet them, the ends protruding past the fist on both sides. NEVER gripped by one end, NEVER pinched between fingertips, NEVER balanced on the fingers. Only her hand and forearm are visible - slim fingers, neat short unpainted nails, clearly a woman's hand - no face, no body, no second person. IF THE PRODUCT IS THE RING-SHAPED MOON KETTLEBELL: she grips the THICK OUTER RIM from the side, palm and fingers wrapped around the outside of the body the way you would carry a heavy pan by its rim, the kettlebell hanging down beside her thigh with her arm relaxed and straight. NEVER with fingers poked through the centre hole, NEVER held flat like a plate or a discus, NEVER raised up in front of her face.",
+      "avoid_products": [
+        "kettlebell_grey",
+        "kettlebell_mint"
+      ],
+      "_note": "2026-12-07: 링형 케틀벨은 '손에 든' 구도에서 번번이 구멍에 손가락을 끼워 접시처럼 든다(11/30 민트, 12/07 그레이). 프롬프트 보강 2회 실패 — 제품에서 제외한다. 덤벨은 이 구도가 잘 나오므로 그대로 쓴다."
     },
     "ang_shadow_edge": {
       "hook": "그림자 경계가 제품을 가로지르게",
@@ -563,10 +568,6 @@
       "hook": "쌓은 책 + 작은 탁상시계",
       "prompt": "PROPS: two or three hardback books stacked flat with a small round travel clock resting on top. The book covers and spines are plain and carry no readable words. Nothing in frame carries printed words."
     },
-    "props_round_speaker": {
-      "hook": "작은 원형 패브릭 스피커",
-      "prompt": "PROPS: one small round fabric-covered speaker, plain and unmarked, placed squarely to one side. Nothing in frame carries printed words."
-    },
     "props_incense_dish": {
       "hook": "향꽂이 + 작은 도자 접시",
       "prompt": "PROPS: a slim wooden incense holder with one unlit stick, resting on a small matte ceramic dish. Nothing in frame carries printed words."
@@ -604,6 +605,11 @@
     "props_wood_tray_cups": {
       "hook": "원목 트레이 + 잔 두 개",
       "prompt": "PROPS: a plain oak serving tray with two small unglazed cups set on it, placed neatly to one side. Nothing in frame carries printed words."
+    },
+    "_removed_round_speaker": {
+      "hook": "작은 원형 패브릭 스피커",
+      "prompt": "PROPS: one small round fabric-covered speaker, plain and unmarked, placed squarely to one side. Nothing in frame carries printed words.",
+      "_note": "2026-12-07 반려: '케틀벨 뒤에 동그란건 뭐야? 그건 지워'. 바닥의 회색 원반으로 읽히고, 링 모양 케틀벨과 형태가 겹쳐 시선을 뺏는다. 배분에서 뺀다."
     }
   },
   "shadow_motifs": {
