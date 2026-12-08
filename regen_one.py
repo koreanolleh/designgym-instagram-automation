@@ -73,8 +73,23 @@ def main():
         return 1
 
     # 방·소품·그림자는 그 날 쓰던 것을 그대로 쓴다 — 한 장만 다른 방이면 캐러셀이 어긋난다.
-    saved = {d["day"]: d for d in plan.get("day_plan", [])} if plan.get("day_plan") else {}
-    rec = saved.get(day, {})
+    # 2026-12-08: plan["day_plan"] 을 읽고 있었는데 그런 키는 없다. 실제 기록은
+    # history 의 마지막 주차 days 에 요일 순서(화·목·일)로 들어 있다. 그래서 여태
+    # 모든 재생성이 소품과 그림자를 조용히 버렸고 — 바로 이 주석이 막으려던 일이다 —
+    # 교체한 한 장만 소품 없는 맨 방으로 나와 캐러셀이 어긋났다.
+    rec = {}
+    weeks = plan.get("history") or []
+    if weeks:
+        last = weeks[-1]
+        # 이번 주 기록인지 확인한다. 어긋나면 남의 주차 소품을 끌어오는 게 더 나쁘다.
+        if last.get("week_of") == plan.get("week_of"):
+            days = last.get("days") or []
+            idx = {"Tuesday": 0, "Thursday": 1, "Sunday": 2}.get(day)
+            if idx is not None and idx < len(days):
+                rec = days[idx]
+        else:
+            log(f"history 마지막 주차({last.get('week_of')})가 이번 주({plan.get('week_of')})와 "
+                "달라 소품·그림자는 안 가져온다")
     setup = os.environ.get("SETUP") or rec.get("setup")
     # 2026-11-30 "맨날 소품이 어떻게 똑같냐" — 반려 사유가 방이 아니라 소품일 때가 있다.
     # 그때 소품만 갈아끼울 수 있어야 한다. 비우면 종전처럼 그 날 쓰던 것을 그대로 쓴다.
