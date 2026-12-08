@@ -6,7 +6,7 @@ name: 인스타 토큰 주간 갱신
 
 on:
   schedule:
-    - cron: '0 18 * * 0'   # UTC 일 18:00 = KST 월 03:00 (지연돼도 월요일 아침 안에 끝난다)
+    - cron: '21 18 * * 0'   # UTC 일 18:00 = KST 월 03:00 (지연돼도 월요일 아침 안에 끝난다)
   workflow_dispatch:
 
 permissions:
