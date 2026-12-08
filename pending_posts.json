@@ -270,7 +270,7 @@
             "ang_in_hand",
             "ang_low_floor"
           ],
-          "props": "props_round_speaker",
+          "props": "props_art_lean",
           "shadow": "shadow_railing"
         },
         {
@@ -301,7 +301,7 @@
     "Tuesday": {
       "date": "2026-12-08",
       "product": "문 케틀벨 4.5kg (라이트그레이)",
-      "hook": "짙은 녹색 벽 + 다크 월넛, 늦은 오후 / 작은 원형 패브릭 스피커 / 난간 세로줄 / 가까이 - 제품이 화면 절반, 손으로 윗부분을 쥐고 들어올리듯, 로우앵글 - 바닥에 폰을 붙이고",
+      "hook": "짙은 녹색 벽 + 다크 월넛, 늦은 오후 / 벽에 기대 세운 액자 / 난간 세로줄 / 가까이 - 제품이 화면 절반, 손으로 윗부분을 쥐고 들어올리듯, 로우앵글 - 바닥에 폰을 붙이고",
       "images": [
         {
           "path": "images/2026-12-07/tue_1_kettlebell_grey.jpg",
